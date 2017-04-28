@@ -1,4 +1,4 @@
-```csharp
+```cs
     using System;
     using System.Diagnostics;
     using System.Linq;
@@ -13,7 +13,7 @@
         /// <summary>
         /// TraceSource
         /// </summary>
-        private static readonly TraceSource _trace = new TraceSource("ELine.ApiConfig", SourceLevels.Verbose).Initialize();
+        private static readonly TraceSource _trace = new TraceSource("xxx.XXXX", SourceLevels.Verbose).Initialize();
 
         static Logger()
         {
